@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+* {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Ensure ReactPlayer video tags look clean */
+div[data-testid="react-player"] video,
+.react-player video,
+video {
+  border-radius: 0.5rem;
+  object-fit: cover;
+  max-height: 700px;
+}
+
+/* --- THEME OVERRIDES --- */
+body, #root {
+  background-color: #1F1F1F !important;
+  color: #C0C0C0 !important;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* Border overrides */
+.border-\[\#C0C0C0\] {
+  border-color: #333333 !important;
+  border-width: 0.5px !important;
+}
+
+.border-opacity-something {
+}
+
+input, textarea {
+  -webkit-user-select: auto;
+  user-select: auto;
+}
+
+@keyframes progress-bar {
+  0% { transform: scaleX(0); transform-origin: left; }
+  50% { transform: scaleX(1); transform-origin: left; }
+  51% { transform: scaleX(1); transform-origin: right; }
+  100% { transform: scaleX(0); transform-origin: right; }
+}
+
+@keyframes slideUpFade {
+  0% { transform: translateY(10px) scale(0.9); opacity: 0; }
+  100% { transform: translateY(0) scale(1); opacity: 1; }
+}
+
+.reaction-flyout-container {
+  animation: slideUpFade 0.05s ease-out forwards;
+}
+
+.reaction-bubble {
+  transition: transform 0.05s ease-out;
+  transform: scale(0);
+  animation: popIn 0.05s ease-out forwards;
+}
+
+@keyframes popIn {
+  0% { transform: scale(0.5); }
+  100% { transform: scale(1); }
+}
+
+.reaction-bubble:nth-child(1) { animation-delay: 0s; }
+.reaction-bubble:nth-child(2) { animation-delay: 0.005s; }
+.reaction-bubble:nth-child(3) { animation-delay: 0.01s; }
+.reaction-bubble:nth-child(4) { animation-delay: 0.015s; }
+.reaction-bubble:nth-child(5) { animation-delay: 0.02s; }
+.reaction-bubble:nth-child(6) { animation-delay: 0.025s; }
+
+.bg-\[\#f0f2f5\], .bg-\[\#F0F2F5\] {
+  background-color: #1F1F1F !important;
+}
+.bg-gray-200, .bg-gray-300, .bg-\[\#e4e6eb\], .bg-white, .bg-gray-50, .bg-gray-100 {
+  background-color: #1F1F1F !important;
+}
+
+.text-black, .text-gray-900, .text-gray-800, .text-gray-700, .text-gray-600, .text-gray-500 {
+  color: #C0C0C0 !important;
+}
+
+.border-gray-200, .border-gray-300, .border-gray-100, .border-\[\#e5e5e5\] {
+  border-color: #333333 !important;
+}
+
+svg, svg.text-black, svg.text-gray-600, svg.text-gray-500, svg.text-blue-500, svg.text-\[\#0084ff\] {
+  color: #C0C0C0 !important;
+}
+
+/* Chat bubble overrides for sender */
+.bg-\[\#0084ff\], .bg-blue-500 {
+  background-color: #3A3A3A !important;
+  color: #C0C0C0 !important;
+}
+.text-white {
+  color: #C0C0C0 !important;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover, 
+input:-webkit-autofill:focus, 
+input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 30px #1F1F1F inset !important;
+  -webkit-text-fill-color: #C0C0C0 !important;
+  transition: background-color 5000s ease-in-out 0s;
+  border-radius: 0.75rem !important; /* matching rounded-xl mostly */
+}
+

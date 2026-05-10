@@ -1,0 +1,7 @@
+.story-gallery-item {
+  transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.story-gallery-item:active {
+  transform: scale(0.95);
+}

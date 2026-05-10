@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+.create-container {
+    @apply flex flex-col items-center min-h-screen bg-[#1F1F1F] font-['Segoe_UI',_sans-serif] p-4 overflow-x-hidden;
+}

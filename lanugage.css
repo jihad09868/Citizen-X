@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+.language-container {
+    @apply fixed inset-0 z-50 flex items-center justify-center bg-gray-500/50;
+}
+.language-modal {
+    @apply bg-[#1F1F1F] p-6 rounded-lg w-80 shadow-xl;
+}

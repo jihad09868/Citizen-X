@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+/* Bubble animations and custom styles if needed */
+.bubble-enter {
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reaction-flyout-container {
+  /* Using Framer Motion for stagger, but keeping some base styles */
+  transform-origin: bottom 20%;
+}
+
+.reaction-icon {
+  transform-origin: bottom center;
+  transition: transform 0.1s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.reaction-icon-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Base hover scale before animations kick in */
+.reaction-icon-wrapper:hover .reaction-icon {
+  transform: scale(1.4) translateY(-5px);
+}
+
+/* Like - Thumbs up rocking */
+.reaction-icon-wrapper:hover .animate-like {
+  animation: rockLike 0.8s infinite ease-in-out;
+}
+@keyframes rockLike {
+  0%, 100% { transform: scale(1.4) translateY(-5px) rotate(0deg); }
+  25% { transform: scale(1.4) translateY(-5px) rotate(-15deg); }
+  75% { transform: scale(1.4) translateY(-5px) rotate(15deg); }
+}
+
+/* Love - Heartbeat */
+.reaction-icon-wrapper:hover .animate-love {
+  animation: heartbeat 0.8s infinite ease-in-out;
+}
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1.4) translateY(-5px); }
+  50% { transform: scale(1.6) translateY(-5px); }
+}
+
+/* Haha - Bouncing/Laughing */
+.reaction-icon-wrapper:hover .animate-haha {
+  animation: laughBounce 0.6s infinite cubic-bezier(0.28, 0.84, 0.42, 1);
+}
+@keyframes laughBounce {
+  0%, 100% { transform: scale(1.4) translateY(-5px); }
+  50% { transform: scale(1.4) translateY(-10px); }
+}
+
+/* Wow - Scale up slightly more */
+.reaction-icon-wrapper:hover .animate-wow {
+  animation: wowScale 1s infinite ease-in-out;
+}
+@keyframes wowScale {
+  0%, 100% { transform: scale(1.4) translateY(-5px); }
+  50% { transform: scale(1.45) translateY(-5px); }
+}
+
+/* Sad - Tear drop / Side sway */
+.reaction-icon-wrapper:hover .animate-sad {
+  animation: sadSway 1.5s infinite ease-in-out;
+}
+@keyframes sadSway {
+  0%, 100% { transform: scale(1.4) translateY(-5px) rotate(0deg); }
+  25% { transform: scale(1.4) translateY(-3px) rotate(-5deg); }
+  75% { transform: scale(1.4) translateY(-3px) rotate(5deg); }
+}
+
+/* Angry - Fast shake */
+.reaction-icon-wrapper:hover .animate-angry {
+  animation: angryShake 0.4s infinite linear;
+}
+@keyframes angryShake {
+  0%, 100% { transform: scale(1.4) translateY(-5px) rotate(0deg); }
+  25% { transform: scale(1.4) translateY(-5px) rotate(-5deg); }
+  75% { transform: scale(1.4) translateY(-5px) rotate(5deg); }
+}

@@ -1,0 +1,4 @@
+/* Custom styles for the login form if needed */
+#login-container {
+  /* Using tailwind utility classes in JSX, but empty file if not needed */
+}

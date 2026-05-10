@@ -1,0 +1,8 @@
+{
+  "name": "Login Demo App",
+  "description": "A simple demonstration of a login screen.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
